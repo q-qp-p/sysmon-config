@@ -9,7 +9,7 @@
                     or deploy for commercial use — with attribution in the text.
 
   MAINTAINED BY:    @THE_VER1TAS
-  LAST CHANGE:      10-28-2026
+  LAST CHANGE:      12-24-2026
   SCHEMA VERSION:   4.91
   REQUIRED:         Sysmon version 15.0 or higher
                     https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon
@@ -1708,8 +1708,7 @@
 
 		<RuleGroup name="Malicious Driver Drop Detected" groupRelation="or">
 			<FileExecutableDetected onmatch="include">
-		        <Hashes condition="contains">MD5=0023ca0ca16a62d93ef51f3df98b2f94</Hashes>
-				<Hashes condition="contains">MD5=01c2e4d8234258451083d6ce4e8910b7</Hashes>
+		       	<Hashes condition="contains">MD5=01c2e4d8234258451083d6ce4e8910b7</Hashes>
 				<Hashes condition="contains">MD5=0308b6888e0f197db6704ca20203eee4</Hashes>
 				<Hashes condition="contains">MD5=04a88f5974caa621cee18f34300fc08a</Hashes>
 				<Hashes condition="contains">MD5=05dd59bd4f175304480affd8f1305c37</Hashes>
